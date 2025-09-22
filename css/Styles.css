@@ -1,0 +1,70 @@
+/* Enhanced Designs */
+body {
+    background: linear-gradient(to bottom right, #fce7f3, #e9d5ff, #dbeafe);
+    overflow-x: hidden;
+  }
+  
+  .product-card {
+    perspective: 1500px;
+    transition: all 0.5s ease;
+    border-radius: 1.5rem;
+    overflow: hidden;
+  }
+  
+  .product-card:hover {
+    transform: perspective(3000px) rotateY(10deg) scale(1.05);
+    box-shadow: 0 25px 50px -12px rgba(236, 72, 153, 0.25);
+  }
+  
+  .product-card img {
+    transition: transform 0.3s ease;
+  }
+  
+  .product-card:hover img {
+    transform: scale(1.1);
+  }
+  
+  /* Navbar Enhancements */
+  nav ul li a {
+    position: relative;
+  }
+  
+  nav ul li a::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #fde047;
+    transition: width 0.3s ease;
+  }
+  
+  nav ul li a:hover::after {
+    width: 100%;
+  }
+  
+  /* Modal Animation */
+  #modal-content {
+    animation: modalPop 0.4s ease-out;
+  }
+  
+  @keyframes modalPop {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+  }
+  
+  /* 3D Character Container */
+  #threejs-character {
+    pointer-events: none;
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 768px) {
+    #threejs-character {
+      width: 150px;
+      height: 150px;
+      bottom: 5px;
+      right: 5px;
+    }
+  }

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BitesBox - Carrito</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+</head>
+<body class="bg-gradient-to-b from-pink-100 to-purple-200 font-sans">
+  <!-- Navbar -->
+  <nav class="bg-pink-600 text-white p-4 fixed w-full top-0 z-10 shadow-lg">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">BitesBox</h1>
+      <ul class="flex space-x-6">
+        <li><a href="index.html" class="hover:text-yellow-300 transition">Inicio</a></li>
+        <li><a href="shop.html" class="hover:text-yellow-300 transition">Tienda</a></li>
+        <li><a href="cart.html" class="hover:text-yellow-300 transition">Carrito</a></li>
+        <li><a href="about.html" class="hover:text-yellow-300 transition">Sobre Nosotros</a></li>
+        <li><a href="contact.html" class="hover:text-yellow-300 transition">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Cart Section -->
+  <section id="cart" class="py-16 bg-gray-100 pt-20">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-bold text-center text-pink-700 mb-8">Tu Carrito</h3>
+      <div id="cart-items" class="bg-white p-6 rounded-lg shadow-lg">
+        <p class="text-gray-600">Tu carrito está vacío.</p>
+      </div>
+      <p class="text-xl font-semibold text-center mt-4">Total: $<span id="cart-total">0.00</span></p>
+      <button id="checkout" class="bg-yellow-400 text-pink-800 px-6 py-3 rounded-full font-semibold hover:bg-yellow-500 transition block mx-auto mt-6">Proceder al Pago</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-pink-600 text-white p-4 text-center">
+    <p>&copy; 2025 BitesBox. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

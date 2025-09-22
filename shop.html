@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BitesBox - Tienda</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+</head>
+<body class="bg-gradient-to-br from-pink-200 via-purple-200 to-blue-200 font-sans antialiased">
+  <!-- Enhanced Navbar -->
+  <nav class="bg-gradient-to-r from-pink-600 to-purple-600 text-white p-4 fixed w-full top-0 z-20 shadow-xl animate__animated animate__fadeInDown">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-3xl font-extrabold tracking-wide animate__animated animate__bounceInLeft">BitesBox</h1>
+      <ul class="flex space-x-8 text-lg">
+        <li><a href="index.html" class="hover:text-yellow-300 transition-all duration-300 hover:scale-110">Inicio</a></li>
+        <li><a href="shop.html" class="hover:text-yellow-300 transition-all duration-300 hover:scale-110">Tienda</a></li>
+        <li><a href="cart.html" class="hover:text-yellow-300 transition-all duration-300 hover:scale-110">Carrito</a></li>
+        <li><a href="about.html" class="hover:text-yellow-300 transition-all duration-300 hover:scale-110">Sobre Nosotros</a></li>
+        <li><a href="contact.html" class="hover:text-yellow-300 transition-all duration-300 hover:scale-110">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Products Section -->
+  <section id="products" class="py-20 bg-white/80 backdrop-blur-md pt-20">
+    <div class="container mx-auto">
+      <h3 class="text-4xl font-bold text-center text-pink-800 mb-12 animate__animated animate__fadeInDown">Nuestra Tienda de Dulces</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        <!-- Producto 1 -->
+        <div class="product-card bg-gradient-to-b from-gray-50 to-white p-8 rounded-2xl shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:scale-105 hover:rotate-y-10 animate__animated animate__fadeInLeft">
+          <img src="https://via.placeholder.com/300x200?text=Chocolates" alt="Chocolates" class="w-full h-56 object-cover rounded-xl mb-6 animate__animated animate__zoomIn">
+          <h4 class="text-2xl font-semibold text-pink-700">Chocolates Premium</h4>
+          <p class="text-gray-700 text-lg">$5.99</p>
+          <button class="add-to-cart bg-pink-600 text-white px-6 py-3 mt-6 rounded-full hover:bg-pink-700 transition-all" data-name="Chocolates Premium" data-price="5.99">Añadir al Carrito</button>
+        </div>
+        <!-- Producto 2 -->
+        <div class="product-card bg-gradient-to-b from-gray-50 to-white p-8 rounded-2xl shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:scale-105 hover:rotate-y-10 animate__animated animate__fadeInUp animate__delay-1s">
+          <img src="https://via.placeholder.com/300x200?text=Gomitas" alt="Gomitas" class="w-full h-56 object-cover rounded-xl mb-6 animate__animated animate__zoomIn">
+          <h4 class="text-2xl font-semibold text-pink-700">Gomitas de Fruta</h4>
+          <p class="text-gray-700 text-lg">$3.99</p>
+          <button class="add-to-cart bg-pink-600 text-white px-6 py-3 mt-6 rounded-full hover:bg-pink-700 transition-all" data-name="Gomitas de Fruta" data-price="3.99">Añadir al Carrito</button>
+        </div>
+        <!-- Producto 3 -->
+        <div class="product-card bg-gradient-to-b from-gray-50 to-white p-8 rounded-2xl shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:scale-105 hover:rotate-y-10 animate__animated animate__fadeInRight animate__delay-2s">
+          <img src="https://via.placeholder.com/300x200?text=Caramelos" alt="Caramelos" class="w-full h-56 object-cover rounded-xl mb-6 animate__animated animate__zoomIn">
+          <h4 class="text-2xl font-semibold text-pink-700">Caramelos Ácidos</h4>
+          <p class="text-gray-700 text-lg">$2.99</p>
+          <button class="add-to-cart bg-pink-600 text-white px-6 py-3 mt-6 rounded-full hover:bg-pink-700 transition-all" data-name="Caramelos Ácidos" data-price="2.99">Añadir al Carrito</button>
+        </div>
+        <!-- Producto 4 -->
+        <div class="product-card bg-gradient-to-b from-gray-50 to-white p-8 rounded-2xl shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:scale-105 hover:rotate-y-10 animate__animated animate__fadeInLeft animate__delay-3s">
+          <img src="https://via.placeholder.com/300x200?text=Paletas" alt="Paletas" class="w-full h-56 object-cover rounded-xl mb-6 animate__animated animate__zoomIn">
+          <h4 class="text-2xl font-semibold text-pink-700">Paletas de Caramelo</h4>
+          <p class="text-gray-700 text-lg">$1.99</p>
+          <button class="add-to-cart bg-pink-600 text-white px-6 py-3 mt-6 rounded-full hover:bg-pink-700 transition-all" data-name="Paletas de Caramelo" data-price="1.99">Añadir al Carrito</button>
+        </div>
+        <!-- Additional products with enhanced design -->
+        <div class="product-card bg-gradient-to-b from-gray-50 to-white p-8 rounded-2xl shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:scale-105 hover:rotate-y-10 animate__animated animate__fadeInUp animate__delay-4s">
+          <img src="https://via.placeholder.com/300x200?text=Chicles" alt="Chicles" class="w-full h-56 object-cover rounded-xl mb-6 animate__animated animate__zoomIn">
+          <h4 class="text-2xl font-semibold text-pink-700">Chicles Menta</h4>
+          <p class="text-gray-700 text-lg">$4.49</p>
+          <button class="add-to-cart bg-pink-600 text-white px-6 py-3 mt-6 rounded-full hover:bg-pink-700 transition-all" data-name="Chicles Menta" data-price="4.49">Añadir al Carrito</button>
+        </div>
+        <div class="product-card bg-gradient-to-b from-gray-50 to-white p-8 rounded-2xl shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:scale-105 hover:rotate-y-10 animate__animated animate__fadeInRight animate__delay-5s">
+          <img src="https://via.placeholder.com/300x200?text=Barritas" alt="Barritas" class="w-full h-56 object-cover rounded-xl mb-6 animate__animated animate__zoomIn">
+          <h4 class="text-2xl font-semibold text-pink-700">Barritas de Chocolate</h4>
+          <p class="text-gray-700 text-lg">$6.99</p>
+          <button class="add-to-cart bg-pink-600 text-white px-6 py-3 mt-6 rounded-full hover:bg-pink-700 transition-all" data-name="Barritas de Chocolate" data-price="6.99">Añadir al Carrito</button>
+        </div>
+        <div class="product-card bg-gradient-to-b from-gray-50 to-white p-8 rounded-2xl shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:scale-105 hover:rotate-y-10 animate__animated animate__fadeInLeft animate__delay-6s">
+          <img src="https://via.placeholder.com/300x200?text=Marshmallows" alt="Marshmallows" class="w-full h-56 object-cover rounded-xl mb-6 animate__animated animate__zoomIn">
+          <h4 class="text-2xl font-semibold text-pink-700">Marshmallows Suaves</h4>
+          <p class="text-gray-700 text-lg">$2.49</p>
+          <button class="add-to-cart bg-pink-600 text-white px-6 py-3 mt-6 rounded-full hover:bg-pink-700 transition-all" data-name="Marshmallows Suaves" data-price="2.49">Añadir al Carrito</button>
+        </div>
+        <div class="product-card bg-gradient-to-b from-gray-50 to-white p-8 rounded-2xl shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:scale-105 hover:rotate-y-10 animate__animated animate__fadeInUp animate__delay-7s">
+          <img src="https://via.placeholder.com/300x200?text=Chocolates+Negros" alt="Chocolates Negros" class="w-full h-56 object-cover rounded-xl mb-6 animate__animated animate__zoomIn">
+          <h4 class="text-2xl font-semibold text-pink-700">Chocolates Negros</h4>
+          <p class="text-gray-700 text-lg">$7.99</p>
+          <button class="add-to-cart bg-pink-600 text-white px-6 py-3 mt-6 rounded-full hover:bg-pink-700 transition-all" data-name="Chocolates Negros" data-price="7.99">Añadir al Carrito</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal for Alerts -->
+  <div id="modal" class="fixed inset-0 bg-black bg-opacity-50 hidden flex items-center justify-center z-50">
+    <div id="modal-content" class="bg-white p-8 rounded-2xl shadow-2xl text-center animate__animated animate__zoomIn">
+      <p id="modal-message" class="text-xl font-semibold text-gray-800"></p>
+      <button id="modal-close" class="bg-pink-600 text-white px-6 py-3 mt-6 rounded-full hover:bg-pink-700 transition-all">Cerrar</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-gradient-to-r from-pink-600 to-purple-600 text-white p-6 text-center animate__animated animate__fadeInUp">
+    <p>&copy; 2025 BitesBox. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
